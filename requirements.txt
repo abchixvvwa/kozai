@@ -1,0 +1,13 @@
+# Зависимости бота
+aiogram==3.7.0
+aiohttp==3.9.5
+
+# Загрузка переменных окружения
+python-dotenv==1.0.1
+
+# ML / CV
+torch
+torchvision
+opencv-python
+Pillow
+numpy
