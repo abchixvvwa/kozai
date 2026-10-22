@@ -18,6 +18,29 @@
 
 ---
 
+## 🇬🇧 In English
+
+**KözAI** is a Telegram bot that screens fundus (retina) photos for **diabetic retinopathy** and grades it into 5 stages (0–4). It is built for rural Kazakhstan, where most district hospitals have the equipment to take retinal photos but no ophthalmologist to read them.
+
+- **Model:** EfficientNet-B3 with Ben Graham preprocessing and focal loss, trained on APTOS 2019
+- **Results:** 88.5% accuracy, quadratic weighted kappa 0.92 (vs. 78.0% / 0.81 for a ResNet-50 baseline)
+- **Explainability:** Grad-CAM heatmaps show which areas of the retina drove each prediction, so a doctor can check it
+- **Safety:** low-confidence scans (< 70%) are rejected instead of guessed
+- **Interface:** Kazakh and Russian; try it at [t.me/KozzzzAI_bot](https://t.me/KozzzzAI_bot)
+
+KözAI is a second-opinion tool. It does not replace a doctor.
+
+---
+
+## 📊 Метрики
+
+| Архитектура | Accuracy | QWK |
+|---|:---:|:---:|
+| ResNet-50 (бейзлайн) | 78.0% | 0.81 |
+| **EfficientNet-B3** | **88.5%** | **0.92** |
+
+---
+
 ## 📌 О проекте
 
 **KözAI** — это Telegram-бот, который принимает снимки глазного дна (фундус-фото) и с помощью глубокой нейросети классифицирует **стадию диабетической ретинопатии** (0–4) по шкале APTOS/EyePACS.
@@ -89,7 +112,7 @@ kozai/
 ### 1. Клонировать репозиторий
 
 ```bash
-git clone https://github.com/your-username/kozai.git
+git clone https://github.com/abchixvvwa/kozai.git
 cd kozai
 ```
 
